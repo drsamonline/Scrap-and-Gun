@@ -2,8 +2,13 @@
 
 # SCRAP &amp; GUN
 
-### Build. Defend. Survive.
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="Scrap-and-Gun — SCRAP &amp; GUN — a retro pixel-art arena-defence shooter with tactical construction, escalating waves, persistent upgrades, roguelite drafts, bosses and local co-op." width="100%">
+</p>
+<!-- visual:end -->
 
+### Build. Defend. Survive.
 
 ![Screenshot](docs/shot.png)
 A retro pixel-art arena defense shooter with tactical construction, escalating enemy waves, persistent upgrades, roguelite drafts, bosses and local co-op.
